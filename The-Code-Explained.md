@@ -1,6 +1,10 @@
+#The Code Explained
+
 > When I was writing my code, only God and me knew what I was writing
 
-> *a couple of months later* Now only God knows
+**_a couple of months later_**
+
+> Now only God knows
 
 Well, sure wouldn't like that to happen to me. :)
 
