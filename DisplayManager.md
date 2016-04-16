@@ -96,10 +96,10 @@ The **Display.sync()** method allows our game loop to run at the specified frame
 
 THe **Display.update()** method updates the display with the new frame.
 
-And the last method **closeDisplay() contains only one statement:
+And the last method **closeDisplay()** contains only one statement:
 ```java
 Display.destroy();
-``
+```
 which closes the display.
 
 ##For quick reference, here is the full code with some comments:
