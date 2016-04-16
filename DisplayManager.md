@@ -72,7 +72,7 @@ and a try-catch block which
 try {
 	Display.setDisplayMode(new DisplayMode(WIDTH,HEIGHT));
 	Display.create(new PixelFormat(), attribs);
-        Display.setTitle("Nas prvi display! :)");
+    Display.setTitle("Nas prvi display! :)");
 
 } catch (LWJGLException e) {
 		e.printStackTrace();
