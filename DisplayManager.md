@@ -78,7 +78,7 @@ try {
 		e.printStackTrace();
 }
 ```
-Where **setDisplayMode* determines the size of the display, and **Display.create** actually creates it.
+Where **setDisplayMode** determines the size of the display, and **Display.create** actually creates it.
 
 After the try-catch block we can see:
 ```java
