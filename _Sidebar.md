@@ -1,4 +1,4 @@
-* [Home](https://github.com/ivanorsolic/OriEngine/wiki/The-Code-Explained)
+* [Home](https://github.com/ivanorsolic/OriEngine/wiki/Home)
 * [About](https://github.com/ivanorsolic/OriEngine/wiki/About)
 * [The Code Explained](https://github.com/ivanorsolic/OriEngine/wiki/The-Code-Explained)
  * [engineTester]()
