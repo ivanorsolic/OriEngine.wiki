@@ -136,8 +136,8 @@ public class DisplayManager {
 			Display.setDisplayMode(new DisplayMode(WIDTH,HEIGHT));
 			//Actually creating the display
 			Display.create(new PixelFormat(), attribs);
-                        //Setting the display title to a custom string
-                        Display.setTitle("Nas prvi display! :)");
+                    //Setting the display title to a custom string
+                    Display.setTitle("Nas prvi display! :)");
 		} catch (LWJGLException e) {
 			e.printStackTrace();
 		}
