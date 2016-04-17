@@ -1,4 +1,4 @@
-This class represents a 3D model stored in memory.
+#This class represents a 3D model stored in memory.
 There are two things we need to know about a model once it is stored in memory:
 
 * The VAO ID
