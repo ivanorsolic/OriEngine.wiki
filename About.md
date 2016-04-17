@@ -40,6 +40,7 @@ Well, as I mentioned before, I've wanted to learn Java so I can develop Android 
 - [ ] Mipmapping
 - [ ] Terrain Generation
 - [ ] Terrain Collision Detection
+
 ## List of packages
 | Package name | Description |
 | --- | --- |
