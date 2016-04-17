@@ -31,8 +31,8 @@ This would be the folder structure for now. As I work I will make sure to keep i
 ## List of packages
 | Package name | Description |
 | --- | --- |
-| `engineTester` | Contains the testing classes for the render engine |
-| `renderEngine` | Contains the DisplayManager, Loader, Renderer and RawModel classes |
+| [`engineTester`](https://github.com/ivanorsolic/OriEngine/wiki/engineTester) | Contains the testing classes for the render engine |
+| [`renderEngine`](https://github.com/ivanorsolic/OriEngine/wiki/renderEngine) | Contains the DisplayManager, Loader, Renderer and RawModel classes |
 
 ## List of Classes
 
