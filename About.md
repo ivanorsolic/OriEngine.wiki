@@ -11,3 +11,33 @@ I've started this project because I wanted to learn Java, and in order to do so,
 ##Why OpenGL, LWJGL2 and Java?
 
 Well, as I mentioned before, I've wanted to learn Java so I can develop Android apps and more, and by using Java and OpenGL I get all of the sweet perks that JVM and OpenGL give in terms of portability, so why the heck not? :)
+
+#Progress tracker
+
+| Date | Description |
+| --- | --- |
+| `16.04.2016.` | Made the repo, first commit, added the DisplayManager class and made the wiki |
+| `17.04.2016.` | Added the Renderer, Loader and RawModel classes, started learning Shaders, updated all the wiki and readme |
+
+#TO-DO list
+
+- [x] Display
+- [x] VAOs and VBOs - Rendering a quad
+- [x] Rendering using glDrawElements
+- [x] Shaders
+- [ ] Coloring using shaders
+- [ ] Texturing
+- [ ] Matrices, moving and rotating
+- [ ] Loading 3D OBJ models
+- [ ] Lighting I
+- [ ] Lighting II
+- [ ] Optimizations
+- [ ] Transparency
+- [ ] Fog
+- [ ] Multitexturing
+- [ ] Player Movement
+- [ ] 3rd Person Camera
+- [ ] Mipmapping
+- [ ] Terrain Generation
+- [ ] Terrain Collision Detection
+
