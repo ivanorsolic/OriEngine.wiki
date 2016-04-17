@@ -38,8 +38,8 @@ This would be the folder structure for now. As I work I will make sure to keep i
 
 | Class name | Package | Description |
 | --- | --- | --- |
-| `MainGameLoop` | `**Engine tester**` | Just a class that tests the engine. |
-| `DisplayManager` | `**Render engine**` | Creates and controls the native window on which all graphics content is rendered. |
-| `Loader` | `**Render engine**` | A class that loads the 3D models into memory, and it does it by storing positional data about the models into VAOs. |
-| `RawModel` | `**Render engine**` | Represents a 3D model stored in memory. |
-| `Renderer` | `**Render engine**` | Renders the 3D model from a VAO. |
+| `MainGameLoop` | **Engine tester** | Just a class that tests the engine. |
+| `DisplayManager` | **Render engine** | Creates and controls the native window on which all graphics content is rendered. |
+| `Loader` | **Render engine** | A class that loads the 3D models into memory, and it does it by storing positional data about the models into VAOs. |
+| `RawModel` | **Render engine** | Represents a 3D model stored in memory. |
+| `Renderer` | **Render engine** | Renders the 3D model from a VAO. |
