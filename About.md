@@ -40,4 +40,18 @@ Well, as I mentioned before, I've wanted to learn Java so I can develop Android 
 - [ ] Mipmapping
 - [ ] Terrain Generation
 - [ ] Terrain Collision Detection
+## List of packages
+| Package name | Description |
+| --- | --- |
+| `engineTester` | Contains the testing classes for the render engine |
+| `renderEngine` | Contains the DisplayManager, Loader, Renderer and RawModel classes |
 
+## List of Classes
+
+| Class name | Package | Description |
+| --- | --- | --- |
+| `MainGameLoop` | *Engine tester* | Just a class that tests the engine. |
+| `DisplayManager` | *Render engine* | Creates and controls the native window on which all graphics content is rendered. |
+| `Loader` | *Render engine* | A class that loads the 3D models into memory, and it does it by storing positional data about the models into VAOs. |
+| `RawModel` | *Render engine* | Represents a 3D model stored in memory. |
+| `Renderer` | *Render engine* | Renders the 3D model from a VAO. |
