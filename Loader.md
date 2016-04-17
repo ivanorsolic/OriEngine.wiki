@@ -1,4 +1,4 @@
-#This class deals loads the 3D models into memory
+#This class loads the 3D models into memory
 
 And it does it by storing positional data about the models into VAOs.
 
