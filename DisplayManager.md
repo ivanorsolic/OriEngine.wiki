@@ -1,6 +1,6 @@
-#The LWJGL Display
+# The LWJGL Display
 
-###Introduction
+### Introduction
 
 The LWJGL library uses its own lightweight native window (known as the Display) and has its own input system. This provides a fast, small context to draw on, enables low latency input and is a solid base for building modern games.
 
@@ -38,8 +38,8 @@ Sleeping is very important in games and is needed otherwise the game loop will r
 
 You can browse through the full [LWJGL Display API](http://legacy.lwjgl.org/javadoc/org/lwjgl/opengl/Display.html) here.
 
-#My code
-###Instance variables
+# My code
+### Instance variables
 
 I've used a couple of static variables to set the width and height of the display:
 ```java
@@ -51,7 +51,7 @@ I also used a variable to set the FPS cap:
 private static final int FPS_CAP = 120;
 ```
 
-###Methods
+### Methods
 
 There are three methods used here.
 
