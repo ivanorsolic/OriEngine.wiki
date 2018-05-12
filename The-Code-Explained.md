@@ -1,4 +1,4 @@
-#The Code Explained
+# The Code Explained
 
 > When I was writing my code, only God and me knew what I was writing
 
@@ -8,7 +8,7 @@
 
 Well, sure wouldn't like that to happen to me. :)
 
-#What can you find here
+# What can you find here
 
 I will provide documentation for the code here.
 I'm currently making this project only for myself and my brother, so this documentation and wiki pages are meant for us.
