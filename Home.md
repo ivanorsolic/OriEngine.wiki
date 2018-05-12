@@ -1,6 +1,4 @@
-#Welcome to the OriEngine wiki!
-
-##Content
+# Content
 
 * [Home](https://github.com/ivanorsolic/OriEngine/wiki/Home)
 * [About](https://github.com/ivanorsolic/OriEngine/wiki/About)
